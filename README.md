@@ -40,17 +40,13 @@ Ana sayfa (arama, kategori filtresi, ürün ızgarası), ürün detayı ve sepet
 
 ## Ekran Görüntüleri
 
-Ana Sayfa
-![home](home.png)
-Arama
-![search](search.png)
-Detay
-![detail](detail.png)
-Sepet
-![cart](cart.png)
-Boş Sepet
-![ecart](<empty cart.png>)
+| Ana Sayfa | Arama | Detay |
+| :---: | :---: | :---: |
+| <img src="home.png" width="220" alt="Ana Sayfa"> | <img src="search.png" width="220" alt="Arama"> | <img src="detail.png" width="220" alt="Detay"> |
 
+| Sepet | Boş Sepet |
+| :---: | :---: |
+| <img src="cart.png" width="220" alt="Sepet"> | <img src="empty%20cart.png" width="220" alt="Boş Sepet"> |
 ## Klasör Yapısı
 
 ```
