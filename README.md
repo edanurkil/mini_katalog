@@ -7,15 +7,15 @@ Ana sayfa (arama, kategori filtresi, ürün ızgarası), ürün detayı ve sepet
 
 ## Kullanılan Flutter Sürümü
 
-- Flutter X.XX.X (stable)
-- Dart X.X.X
+- Flutter 3.47.4 (stable)
+- Dart 3.13.3
 
 ## Çalıştırma Adımları
 
 1. Flutter SDK'yı kurun: https://docs.flutter.dev/get-started/install
 2. Repoyu klonlayın:
    ```bash
-   git clone https://github.com/<kullanici-adi>/mini_katalog.git
+   git clone https://github.com/edanurkil/mini_katalog.git
    cd mini_katalog
    ```
 3. Paketleri indirin:
@@ -36,17 +36,18 @@ Ana sayfa (arama, kategori filtresi, ürün ızgarası), ürün detayı ve sepet
 - `Image.asset` ve `Image.network`
 - Arama ve kategori filtreleme
 - Sepet için basit state yönetimi (`ChangeNotifier`)
-- Ekstra paket kullanılmamıştır
+- Uygulamada Flutter SDK dışında ek paket kullanılmamıştır
 
 ## Ekran Görüntüleri
 
 | Ana Sayfa | Arama | Detay |
 | :---: | :---: | :---: |
-| <img src="home.png" width="220" alt="Ana Sayfa"> | <img src="search.png" width="220" alt="Arama"> | <img src="detail.png" width="220" alt="Detay"> |
+| ![Ana Sayfa](screenshots/home.png) | ![Arama](screenshots/search.png) | ![Detay](screenshots/detail.png) |
 
 | Sepet | Boş Sepet |
 | :---: | :---: |
-| <img src="cart.png" width="220" alt="Sepet"> | <img src="empty%20cart.png" width="220" alt="Boş Sepet"> |
+| ![Sepet](screenshots/cart.png) | ![Boş Sepet](screenshots/empty_cart.png) |
+
 ## Klasör Yapısı
 
 ```
